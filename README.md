@@ -32,7 +32,7 @@ Urumqi Metro is a station-building and ticketing expansion for Minecraft Transit
 
 ### ✅ Done (v1.0.0-release)
 - [x] Platform screen doors and Passenger Information Display Systems (PIDS) for Metro Lines 1 & 2
-- [x] 2 Airport Express-specific transfer wall stickers and 2 general-purpose transfer wall stickers
+- [x] 2 Airport MRT-specific transfer wall stickers and 2 general-purpose transfer wall stickers
 - [x] 2 styles of station entrance hanging signs
 - [x] A brand-new ticketing system, including single-journey ticket issuance and settlement
 - [x] Station information board system, including a station district map editor
