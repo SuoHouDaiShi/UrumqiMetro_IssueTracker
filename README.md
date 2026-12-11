@@ -37,7 +37,7 @@ Urumqi Metro is a station-building and ticketing expansion for Minecraft Transit
 - [x] A brand-new ticketing system, including single-journey ticket issuance and settlement
 - [x] Station information board system, including a station district map editor
 
-### 🗓️ Planned
+### 🗓️ Planned (ETA Jan, 2027)
 - [ ] Urumqi BRT half-height platform screen doors (2 styles)
 - [ ] Urumqi BRT Passenger Information Display System
 - [ ] Urumqi BRT ticket gates
