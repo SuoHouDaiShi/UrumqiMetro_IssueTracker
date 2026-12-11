@@ -1,2 +1,43 @@
-# UrumqiMetro_IssueTracker
-乌鲁木齐地铁扩展模组的问题反馈区 / Issue tracker of Urumqi Metro Mod
+# Urumqi Metro
+
+> [中文版](README_zh.md)
+
+> A station-building and ticketing expansion for Minecraft Transit Railway. Modeled after the real-world Urumqi Metro Lines 1 & 2 and the Airport Express, it strings together street-level wayfinding, concourse ticketing, card tapping, platform waiting, and boarding guidance into a complete in-game flow. Recreate real stations or fit the same facilities into your own network. Station names, line colors, termini, and arrival info follow the corresponding MTR data.
+
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-green)](https://www.minecraft.net/)
+[![Loader](https://img.shields.io/badge/Loader-Forge%2047.4.1-blue)]()
+[![Version](https://img.shields.io/badge/version-1.0.0--release-brightgreen)]()
+
+## Overview
+
+Urumqi Metro is a station-building and ticketing expansion for Minecraft Transit Railway. Modeled after the real-world Urumqi Metro Lines 1 & 2 and the Airport Express, it strings together street-level wayfinding, concourse ticketing, card tapping, platform waiting, and boarding guidance into a complete in-game flow. Recreate real stations or fit the same facilities into your own network.
+
+## Features
+
+- 🏷️ **Station Facilities & Wayfinding**: Double-sided street direction signs, entrance hanging signs, transfer wall/floor stickers, waiting benches, metal barricades, two platform screen door styles, wall-mounted station name signs, and route maps
+- 📺 **PIDS & Information Boards**: Two PIDS models bind to MTR platforms to show the next two trains, termini, and the in-game clock; double-sided station information boards display exit surroundings, district maps, network maps, and evacuation diagrams
+- 🎫 **Ticketing, Top-up & Gates**: Zoomable network map for station selection, Hongshan Card and Octopus independent stored value, gates with entry/exit/maintenance modes
+- 🧩 **MTR Data Integration**: Station names, line colors, termini, and arrival info follow the corresponding MTR data
+- 🌐 **Localization**: `zh_cn`, `zh_hk`, `lzh`, `en_us`, plus a Uyghur-compatible rendering mode
+
+## Installation
+
+1. Install Minecraft Java Edition 1.20.1 and Java 17+.
+2. Install Forge 47.4.1.
+3. Place MTR 4.0.5 and `Urumqi-Metro-1.0.0-release-forge-1.20.1.jar` into the `mods/` folder.
+4. Install MTR 4.0.5 on both client and server, then launch the game.
+5. Installing the Modern UI mod alongside is recommended for better text rendering quality and performance.
+
+## Development Roadmap
+
+### ✅ Done (v1.0.0-release)
+- [x] Platform screen doors and Passenger Information Display Systems (PIDS) for Metro Lines 1 & 2
+- [x] 2 Airport Express-specific transfer wall stickers and 2 general-purpose transfer wall stickers
+- [x] 2 styles of station entrance hanging signs
+- [x] A brand-new ticketing system, including single-journey ticket issuance and settlement
+- [x] Station information board system, including a station district map editor
+
+### 🗓️ Planned
+- [ ] Urumqi BRT half-height platform screen doors (2 styles)
+- [ ] Urumqi BRT Passenger Information Display System
+- [ ] Urumqi BRT ticket gates
