@@ -6,6 +6,10 @@
 [![Loader](https://img.shields.io/badge/Loader-Forge%2047.4.1-blue)]()
 [![Version](https://img.shields.io/badge/version-1.0.0--release-brightgreen)]()
 
+[![CurseForge](https://img.shields.io/badge/CurseForge-Download-orange?logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/umtr-urumqi-metro)
+[![Modrinth](https://img.shields.io/badge/Modrinth-Download-1bd96a?logo=modrinth&logoColor=white)](https://modrinth.com/mod/umtr)
+[![MTRBBS](https://img.shields.io/badge/MTRBBS-Discussion-blue)](https://www.mtrbbs.top/thread-9631-1-1.html)
+
 ## 简介
 
 乌鲁木齐地铁是 Minecraft Transit Railway 的车站建设与票务扩展模组。模组参考乌鲁木齐地铁 1、2 号线和机场捷运的实物设计，把站外找路、站厅购票、刷卡通行、站台候车和乘降导向串成一套完整的游戏内流程。你可以复刻现实车站，也可以把同样的设施装进自建线网。
