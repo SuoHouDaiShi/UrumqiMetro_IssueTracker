@@ -8,7 +8,7 @@
 
 [![CurseForge](https://img.shields.io/badge/CurseForge-Download-orange?logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/umtr-urumqi-metro)
 [![Modrinth](https://img.shields.io/badge/Modrinth-Download-1bd96a?logo=modrinth&logoColor=white)](https://modrinth.com/mod/umtr)
-[![MTRBBS](https://img.shields.io/badge/MTRBBS-Discussion-blue)](https://www.mtrbbs.top/thread-9631-1-1.html)
+[![MTRBBS](https://img.shields.io/badge/MTRBBS-发布页面-Blue)](https://www.mtrbbs.top/thread-9631-1-1.html)
 
 ## 简介
 
