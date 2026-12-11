@@ -8,6 +8,9 @@
 [![Loader](https://img.shields.io/badge/Loader-Forge%2047.4.1-blue)]()
 [![Version](https://img.shields.io/badge/version-1.0.0--release-brightgreen)]()
 
+[![CurseForge](https://img.shields.io/badge/CurseForge-Download-orange?logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/umtr-urumqi-metro)
+[![Modrinth](https://img.shields.io/badge/Modrinth-Download-1bd96a?logo=modrinth&logoColor=white)](https://modrinth.com/mod/umtr)
+
 ## Overview
 
 Urumqi Metro is a station-building and ticketing expansion for Minecraft Transit Railway. Modeled after the real-world Urumqi Metro Lines 1 & 2 and the Airport Express, it strings together street-level wayfinding, concourse ticketing, card tapping, platform waiting, and boarding guidance into a complete in-game flow. Recreate real stations or fit the same facilities into your own network.
