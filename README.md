@@ -33,14 +33,24 @@ Urumqi Metro is a station-building and ticketing expansion for Minecraft Transit
 
 ## Development Roadmap
 
-### ✅ Done (v1.0.0-release)
-- [x] Platform screen doors and Passenger Information Display Systems (PIDS) for Metro Lines 1 & 2
-- [x] 2 Airport MRT-specific transfer wall stickers and 2 general-purpose transfer wall stickers
-- [x] 2 styles of station entrance hanging signs
-- [x] A brand-new ticketing system, including single-journey ticket issuance and settlement
-- [x] Station information board system, including a station district map editor
+## Development Roadmap
 
-### 🗓️ Planned (ETA Jan, 2027)
-- [ ] Urumqi BRT half-height platform screen doors (2 styles)
+### ✅ Completed (v1.0.0-release)
+- [x] Platform screen doors and Passenger Information Display System (PIDS) for Metro Lines 1 and 2
+- [x] 2 Airport Express dedicated transfer wall stickers, 2 general transfer wall stickers
+- [x] 2 styles of station entrance hanging signs
+- [x] Brand-new ticketing system, including single-journey ticket issuance and settlement
+- [x] Station comprehensive information board system, including station neighborhood map editor
+
+### 🚧 In Progress (ETA End of Dec 2026)
+
+- [X] Text rendering, code structure optimization
+- [ ] Optimize the existing community-ported MTR3 version and eventually merge it into the main project
+- [ ] Port the same version to Fabric
+- [ ] Port upward to 1.21.1 NeoForge / 1.20.4
+- [ ] Port downward to 1.19.2 / 1.18.2
+
+### 🗓️ Planned (ETA Jan 2027)
+- [ ] Urumqi BRT semi-high platform screen doors (2 styles)
 - [ ] Urumqi BRT Passenger Information Display System
 - [ ] Urumqi BRT ticket gates
