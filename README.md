@@ -13,12 +13,12 @@
 
 ## Overview
 
-Urumqi Metro is a station-building and ticketing expansion for Minecraft Transit Railway. Modeled after the real-world Urumqi Metro Lines 1 & 2 and the Airport Express, it strings together street-level wayfinding, concourse ticketing, card tapping, platform waiting, and boarding guidance into a complete in-game flow. Recreate real stations or fit the same facilities into your own network.
+Urumqi Metro is a station-building and ticketing expansion for Minecraft Transit Railway. Modeled after the real-world Urumqi Metro Lines 1 & 2 and the Airport MRT, it strings together street-level wayfinding, concourse ticketing, card tapping, platform waiting, and boarding guidance into a complete in-game flow. Recreate real stations or fit the same facilities into your own network.
 
 ## Features
 
 - 🏷️ **Station Facilities & Wayfinding**: Double-sided street direction signs, entrance hanging signs, transfer wall/floor stickers, waiting benches, metal barricades, two platform screen door styles, wall-mounted station name signs, and route maps
-- 📺 **PIDS & Information Boards**: Two PIDS models bind to MTR platforms to show the next two trains, termini, and the in-game clock; double-sided station information boards display exit surroundings, district maps, network maps, and evacuation diagrams
+- 📺 **PIDS & Information Boards**: Two PIDS models bind to MTR platforms to show the next two trains, terminal station, and the in-game clock; double-sided station information boards display exit surroundings, district maps, network maps, and evacuation diagrams
 - 🎫 **Ticketing, Top-up & Gates**: Zoomable network map for station selection, Hongshan Card and Octopus independent stored value, gates with entry/exit/maintenance modes
 - 🧩 **MTR Data Integration**: Station names, line colors, termini, and arrival info follow the corresponding MTR data
 - 🌐 **Localization**: `zh_cn`, `zh_hk`, `lzh`, `en_us`, plus a Uyghur-compatible rendering mode
