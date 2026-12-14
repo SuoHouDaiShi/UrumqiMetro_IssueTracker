@@ -31,25 +31,36 @@ Urumqi Metro is a station-building and ticketing expansion for Minecraft Transit
 4. Install MTR 4.0.5 on both client and server, then launch the game.
 5. Installing the Modern UI mod alongside is recommended for better text rendering quality and performance.
 
-## Development Roadmap
+## Roadmap
 
-### ✅ Completed (v1.0.0-release)
+### ✅ Completed
 - [x] Platform screen doors and Passenger Information Display System (PIDS) for Metro Lines 1 and 2
-- [x] 2 Airport MRT dedicated transfer wall stickers, 2 general transfer wall stickers
+- [x] 2 Airport MRT transfer wall stickers, 2 general transfer wall stickers
 - [x] 2 station entrance hanging signs
 - [x] Brand-new ticketing system, including single-journey ticket issuance and settlement
-- [x] Station comprehensive information board system, including station area map editor
+- [x] Station comprehensive information board system, including station neighborhood map editor
 
 ### 🚧 In Progress (ETA end of Dec 2026)
 
-- [X] Text rendering, code structure optimization
-- [ ] Optimize the existing community-ported MTR3 version and eventually merge it into the main project
-- [ ] Port the same version to Fabric
-- [ ] Port upward to 1.21.1 NeoForge / 1.20.4
+- [X] Text rendering, code structure, and performance optimization
+- [ ] Station decoration content for Metro Line 2
+- [ ] First round of porting and adaptation
+    - [X] 1.21.1 NeoForge
+    - [ ] 1.20.4 Forge
+    - [ ] 1.20.1 Forge (MTR3)
 
 ### 🗓️ Planned (ETA Jan 2027)
 
-- [ ] Redo existing platform screen door models
-- [ ] Urumqi BRT half-height platform screen doors (2 models)
+- [ ] Remake of existing platform screen door models
+- [ ] Urumqi BRT half-height platform screen doors (2 types)
 - [ ] Urumqi BRT Passenger Information Display System
-- [ ] Port downward to 1.19.2 / 1.18.2
+- [ ] Second round of porting and adaptation
+    - [ ] 1.20.4 Fabric
+    - [ ] 1.20.1 Fabric
+
+### 🗓️ Planned
+
+- [ ] Urumqi Metro Lines 1 and 2 train add-ons
+- [ ] Third round of porting and adaptation
+    - [ ] 1.19.2 Forge / Fabric
+    - [ ] 1.18.2 Forge / Fabric
