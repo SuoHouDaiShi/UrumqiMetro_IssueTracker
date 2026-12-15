@@ -31,36 +31,32 @@ Urumqi Metro is a station-building and ticketing expansion for Minecraft Transit
 4. Install MTR 4.0.5 on both client and server, then launch the game.
 5. Installing the Modern UI mod alongside is recommended for better text rendering quality and performance.
 
-## Roadmap
+## Development Roadmap
 
 ### ✅ Completed
-- [x] Platform screen doors and Passenger Information Display System (PIDS) for Metro Lines 1 and 2
-- [x] 2 Airport MRT transfer wall stickers, 2 general transfer wall stickers
-- [x] 2 station entrance hanging signs
+- [x] Metro Lines 1 & 2 platform screen doors and Passenger Information Display System (PIDS)
+- [x] Airport APM dedicated transfer wall stickers (2 designs), general transfer wall stickers (2 designs)
+- [x] Station entrance/exit hanging signs (2 designs)
 - [x] Brand-new ticketing system, including single-journey ticket issuance and settlement
 - [x] Station comprehensive information board system, including station neighborhood map editor
 
-### 🚧 In Progress (ETA end of Dec 2026)
+### 🚧 In Progress (ETA Jan 2027)
 
 - [X] Text rendering, code structure, and performance optimization
-- [ ] Station decoration content for Metro Line 2
-- [ ] First round of porting and adaptation
+- [ ] Redo existing platform screen door models
+- [ ] Metro Line 2 station decorative content
+- [X] Urumqi BRT half-height platform screen doors (2 designs)
+- [ ] Urumqi BRT Passenger Information Display System
+- [ ] First and Second round of porting
     - [X] 1.21.1 NeoForge
     - [ ] 1.20.4 Forge
     - [ ] 1.20.1 Forge (MTR3)
-
-### 🗓️ Planned (ETA Jan 2027)
-
-- [ ] Remake of existing platform screen door models
-- [ ] Urumqi BRT half-height platform screen doors (2 types)
-- [ ] Urumqi BRT Passenger Information Display System
-- [ ] Second round of porting and adaptation
     - [ ] 1.20.4 Fabric
     - [ ] 1.20.1 Fabric
 
 ### 🗓️ Planned
 
-- [ ] Urumqi Metro Lines 1 and 2 train add-ons
-- [ ] Third round of porting and adaptation
+- [ ] Urumqi Metro Lines 1 & 2 train addon
+- [ ] Third round of porting/
     - [ ] 1.19.2 Forge / Fabric
     - [ ] 1.18.2 Forge / Fabric
