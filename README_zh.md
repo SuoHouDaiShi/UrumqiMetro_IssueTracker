@@ -50,8 +50,6 @@
     - [X] 1.21.1 NeoForge
     - [ ] 1.20.4 Forge
     - [ ] 1.20.1 Forge (MTR3)
-    - [ ] 1.20.4 Fabric
-    - [ ] 1.20.1 Fabric
 
 ### 🗓️ 计划中
 
@@ -59,3 +57,5 @@
 - [ ] 第三轮移植适配
     - [ ] 1.19.2 Forge / Fabric
     - [ ] 1.18.2 Forge / Fabric
+    - [ ] 1.20.4 Fabric
+    - [ ] 1.20.1 Fabric
