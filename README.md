@@ -35,28 +35,32 @@ Urumqi Metro is a station-building and ticketing expansion for Minecraft Transit
 
 ### ✅ Completed
 - [x] Metro Lines 1 & 2 platform screen doors and Passenger Information Display System (PIDS)
-- [x] Airport APM dedicated transfer wall stickers (2 designs), general transfer wall stickers (2 designs)
-- [x] Station entrance/exit hanging signs (2 designs)
-- [x] Brand-new ticketing system, including single-journey ticket issuance and settlement
+- [x] 2 Airport Express dedicated transfer wall stickers, 2 general transfer wall stickers
+- [x] 2 styles of station entrance/exit hanging signs
+- [x] New ticketing system, including single-trip ticket issuance and settlement
 - [x] Station comprehensive information board system, including station neighborhood map editor
+- [x] Text rendering, code structure, and performance optimization
+- [x] Remodeled existing platform screen door models
+- [x] Metro Line 2 station decoration content (Part 1)
+- [x] BRT station wayfinding
+- [x] Porting & compatibility
+    - [x] 1.21.1 NeoForge
+    - [x] 1.20.4 Forge
+    - [x] 1.20.1 Forge (MTR3)
 
-### 🚧 In Progress (ETA Jan 2027)
-
-- [X] Text rendering, code structure, and performance optimization
-- [ ] Redo existing platform screen door models
-- [ ] Metro Line 2 station decorative content
-- [X] Urumqi BRT half-height platform screen doors (2 designs)
-- [ ] Urumqi BRT Passenger Information Display System
-- [ ] First and Second round of porting
-    - [X] 1.21.1 NeoForge
-    - [ ] 1.20.4 Forge
-    - [ ] 1.20.1 Forge (MTR3)
-    - [ ] 1.20.4 Fabric
-    - [ ] 1.20.1 Fabric
+### 🚧 In Progress (Estimated H1 2027)
+- [ ] Uyghur audio announcements support
+- [ ] Diverse Metro PIDS advertisements
+- [ ] Cloth Config settings page optimization
+- [ ] PBR textures and shader support
+- [ ] LOD optimization
+- [ ] Metro Line 2 station decoration content (Part 2)
+- [ ] Other Urumqi Metro easter eggs
 
 ### 🗓️ Planned
-
 - [ ] Urumqi Metro Lines 1 & 2 train addon
-- [ ] Third round of porting/
+- [ ] Third-round porting & compatibility
     - [ ] 1.19.2 Forge / Fabric
     - [ ] 1.18.2 Forge / Fabric
+    - [ ] 1.20.4 Fabric
+    - [ ] 1.20.1 Fabric
